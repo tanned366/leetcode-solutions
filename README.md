@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/tanned366/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/tanned366/leetcode-solutions/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0696-count-binary-substrings](https://github.com/tanned366/leetcode-solutions/tree/master/0696-count-binary-substrings) |
+| [0709-to-lower-case](https://github.com/tanned366/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [0767-reorganize-string](https://github.com/tanned366/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1205-defanging-an-ip-address](https://github.com/tanned366/leetcode-solutions/tree/master/1205-defanging-an-ip-address) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/tanned366/leetcode-solutions/tree/master/2021-remove-all-occurrences-of-a-substring) |
