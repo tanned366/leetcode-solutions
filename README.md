@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/tanned366/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0654-maximum-binary-tree) |
 | [0695-max-area-of-island](https://github.com/tanned366/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [0706-design-hashmap](https://github.com/tanned366/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0792-binary-search](https://github.com/tanned366/leetcode-solutions/tree/master/0792-binary-search) |
 | [0860-lemonade-change](https://github.com/tanned366/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/tanned366/leetcode-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/tanned366/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0621-task-scheduler](https://github.com/tanned366/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0645-set-mismatch](https://github.com/tanned366/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0706-design-hashmap](https://github.com/tanned366/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0767-reorganize-string](https://github.com/tanned366/leetcode-solutions/tree/master/0767-reorganize-string) |
 ## Bit Manipulation
 |  |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/tanned366/leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/tanned366/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/tanned366/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
+| [0706-design-hashmap](https://github.com/tanned366/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0908-middle-of-the-linked-list](https://github.com/tanned366/leetcode-solutions/tree/master/0908-middle-of-the-linked-list) |
 | [1411-convert-binary-number-in-a-linked-list-to-integer](https://github.com/tanned366/leetcode-solutions/tree/master/1411-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
@@ -518,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/tanned366/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/tanned366/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/tanned366/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
+| [0706-design-hashmap](https://github.com/tanned366/leetcode-solutions/tree/master/0706-design-hashmap) |
 ## Iterator
 |  |
 | ------- |
@@ -555,4 +559,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0654-maximum-binary-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/tanned366/leetcode-solutions/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
