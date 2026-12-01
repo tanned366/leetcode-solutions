@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tanned366/leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/tanned366/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/tanned366/leetcode-solutions/tree/master/0338-counting-bits) |
+| [0401-binary-watch](https://github.com/tanned366/leetcode-solutions/tree/master/0401-binary-watch) |
 | [0645-set-mismatch](https://github.com/tanned366/leetcode-solutions/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/tanned366/leetcode-solutions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/tanned366/leetcode-solutions/tree/master/0089-gray-code) |
 | [0257-binary-tree-paths](https://github.com/tanned366/leetcode-solutions/tree/master/0257-binary-tree-paths) |
+| [0401-binary-watch](https://github.com/tanned366/leetcode-solutions/tree/master/0401-binary-watch) |
 ## Design
 |  |
 | ------- |
