@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/tanned366/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/tanned366/leetcode-solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/tanned366/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/tanned366/leetcode-solutions/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0767-reorganize-string](https://github.com/tanned366/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1205-defanging-an-ip-address](https://github.com/tanned366/leetcode-solutions/tree/master/1205-defanging-an-ip-address) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/tanned366/leetcode-solutions/tree/master/2021-remove-all-occurrences-of-a-substring) |
