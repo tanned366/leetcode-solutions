@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/tanned366/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0645-set-mismatch](https://github.com/tanned366/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0654-maximum-binary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0654-maximum-binary-tree) |
+| [0695-max-area-of-island](https://github.com/tanned366/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0792-binary-search](https://github.com/tanned366/leetcode-solutions/tree/master/0792-binary-search) |
 | [0860-lemonade-change](https://github.com/tanned366/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/tanned366/leetcode-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0427-construct-quad-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0427-construct-quad-tree) |
 | [0463-island-perimeter](https://github.com/tanned366/leetcode-solutions/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/tanned366/leetcode-solutions/tree/master/0566-reshape-the-matrix) |
+| [0695-max-area-of-island](https://github.com/tanned366/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0898-transpose-matrix](https://github.com/tanned366/leetcode-solutions/tree/master/0898-transpose-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/tanned366/leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Math
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/tanned366/leetcode-solutions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0684-redundant-connection](https://github.com/tanned366/leetcode-solutions/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/tanned366/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/tanned366/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tanned366/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/tanned366/leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
@@ -468,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/tanned366/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0684-redundant-connection](https://github.com/tanned366/leetcode-solutions/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/tanned366/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/tanned366/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tanned366/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/tanned366/leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
@@ -493,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/tanned366/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/tanned366/leetcode-solutions/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/tanned366/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [1631-path-with-minimum-effort](https://github.com/tanned366/leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Backtracking
 |  |
