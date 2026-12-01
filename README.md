@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/tanned366/leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/tanned366/leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0783-search-in-a-binary-search-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0783-search-in-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/tanned366/leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/tanned366/leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0783-search-in-a-binary-search-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0783-search-in-a-binary-search-tree) |
 ## String Matching
 |  |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/tanned366/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/tanned366/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/tanned366/leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0743-network-delay-time](https://github.com/tanned366/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tanned366/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/tanned366/leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
